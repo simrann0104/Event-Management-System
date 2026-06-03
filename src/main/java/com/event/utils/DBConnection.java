@@ -7,9 +7,9 @@ import java.sql.SQLException;
 public class DBConnection {
 
     // 🔐 DB Configuration
-    private static final String URL = "jdbc:mysql://localhost:3306/event_management?useSSL=false&serverTimezone=UTC";
+    private static final String URL = "jdbc:mysql://localhost:3305/event_management?useSSL=false&serverTimezone=UTC";
     private static final String USER = "root";
-    private static final String PASSWORD = "9646348062"; // 🔴 change this
+    private static final String PASSWORD = "java123"; // 🔴 change this
 
     private static Connection connection;
 
